@@ -5,6 +5,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "20:00"
+      timezone: Asia/Shanghai
     groups:
       go:
         patterns:
@@ -15,6 +18,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "20:00"
+      timezone: Asia/Shanghai
     groups:
       actions:
         patterns:
